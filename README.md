@@ -1,5 +1,7 @@
 # WMS Integration Hub
 
+[![CI](https://github.com/vovaddk/wms-integration-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/vovaddk/wms-integration-hub/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 An integration hub that sits between external systems (an ERP and an e-commerce shop, both simulated) and a
 warehouse management system. It accepts orders, ASNs and product master data over webhooks and CSV file drops,
 stages everything in an inbox, applies it to the WMS tables, and publishes resulting events to subscribers
